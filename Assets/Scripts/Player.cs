@@ -7,39 +7,41 @@ public class Player : MonoBehaviour
     private float tempoSegurandoTecla = 0f;
     private float tempoInicioPress = 0f;
     private bool estaPressionado = false;
+    public GameManager gameManagerScript;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-
+        gameManagerScript = FindObjectOfType<GameManager>();
     }
 
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKeyDown("space"))
+        if (gameManagerScript.gameStarted)
         {
-            tempoInicioPress = Time.time;
-            estaPressionado = true;
+            if (Input.GetKeyDown("space"))
+            {
+                tempoInicioPress = Time.time;
+                estaPressionado = true;
+            }
+
+            if (Input.GetKey("space"))
+            {
+                tempoSegurandoTecla = Time.time - tempoInicioPress;
+            }
+
+            if (Input.GetKeyUp("space"))
+            {
+
+
+                estaPressionado = false;
+                Shoot(tempoSegurandoTecla);
+
+                
+            }
         }
-
-        if (Input.GetKey("space"))
-        {
-            tempoSegurandoTecla = Time.time - tempoInicioPress;
-        }
-
-        if (Input.GetKeyUp("space"))
-        {
-
-
-            estaPressionado = false;
-            Shoot(tempoSegurandoTecla);
-
-            // if (Input.GetKeyDown("space"))
-            // {
-            //     Shoot();
-            // }
-        }
+        
 
         
     }
