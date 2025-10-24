@@ -8,6 +8,8 @@ public class GameManager : MonoBehaviour
     public GameObject contador;
     public GameObject startButton;
     public GameObject tittle;
+
+    public GameObject icon;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -21,7 +23,8 @@ public class GameManager : MonoBehaviour
     }
 
     public void startGame()
-    {
+    {   
+        icon.SetActive(false);
         tittle.SetActive(false);
         contador.SetActive(true);
         startButton.SetActive(false);
