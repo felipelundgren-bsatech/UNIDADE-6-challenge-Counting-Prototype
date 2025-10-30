@@ -20,7 +20,6 @@ public class Player : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (gameManagerScript.gameStarted)
         {
             if (Input.GetKeyDown("space"))
             {
@@ -42,7 +41,7 @@ public class Player : MonoBehaviour
 
                 estaPressionado = false;
                 Shoot(tempoSegurandoTecla);
-                gameManagerScript.slider.value = 0;
+                powerslider.value = 0;
 
                 
             }
@@ -70,3 +69,4 @@ public class Player : MonoBehaviour
         powerslider.value += 0.5f * Time.deltaTime;
     }
 }
+
