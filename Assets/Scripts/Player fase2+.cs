@@ -41,7 +41,7 @@ public class Player2 : MonoBehaviour
 
                 estaPressionado = false;
                 Shoot(tempoSegurandoTecla);
-                gameManagerScript.slider.value = 0;
+                powerslider.value = 0;
 
                 
             }

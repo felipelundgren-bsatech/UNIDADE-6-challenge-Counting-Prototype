@@ -4,7 +4,7 @@ public class TargetFase2 : MonoBehaviour
 {
     public float limiteDireita = -9.5f;
     public float limiteEsquerda = -13.5f;
-
+    
     private bool estaMovendoParaEsquerda = true;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created

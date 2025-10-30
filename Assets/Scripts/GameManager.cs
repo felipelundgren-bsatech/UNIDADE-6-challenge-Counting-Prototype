@@ -8,8 +8,8 @@ public class GameManager : MonoBehaviour
     public GameObject contador;
     public GameObject startButton;
     public GameObject tittle;
-
     public GameObject icon;
+    public Slider powerSlider;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -25,9 +25,10 @@ public class GameManager : MonoBehaviour
     public void startGame()
     {   
         icon.SetActive(false);
-        tittle.SetActive(false);
-        contador.SetActive(true);
-        startButton.SetActive(false);
+        if(tittle != null) tittle.SetActive(false);
+        if(contador != null) contador.SetActive(true);
+        if(powerSlider != null) powerSlider.gameObject.SetActive(true);
+        if(startButton != null) startButton.SetActive(false);
         gameStarted = true;
         Debug.Log(gameStarted);
     }

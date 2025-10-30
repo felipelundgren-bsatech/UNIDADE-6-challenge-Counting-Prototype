@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections;
+using UnityEngine.UI;
 
 public class Player : MonoBehaviour
 {
@@ -7,6 +8,7 @@ public class Player : MonoBehaviour
     private float tempoSegurandoTecla = 0f;
     private float tempoInicioPress = 0f;
     private bool estaPressionado = false;
+    public Slider powerslider;
     public GameManager gameManagerScript;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -18,17 +20,19 @@ public class Player : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (gameManagerScript.gameStarted)
         {
             if (Input.GetKeyDown("space"))
             {
                 tempoInicioPress = Time.time;
                 estaPressionado = true;
+
             }
 
             if (Input.GetKey("space"))
             {
                 tempoSegurandoTecla = Time.time - tempoInicioPress;
+                AumentandoSlider();
+                
             }
 
             if (Input.GetKeyUp("space"))
@@ -37,6 +41,7 @@ public class Player : MonoBehaviour
 
                 estaPressionado = false;
                 Shoot(tempoSegurandoTecla);
+                powerslider.value = 0;
 
                 
             }
@@ -58,4 +63,10 @@ public class Player : MonoBehaviour
         yield return new WaitForSeconds(4);
         Destroy(objetoParaDestruir);
     }
+
+    void AumentandoSlider()
+    {
+        powerslider.value += 0.5f * Time.deltaTime;
+    }
 }
+

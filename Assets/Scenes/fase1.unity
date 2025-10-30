@@ -847,7 +847,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &402748542
 RectTransform:
   m_ObjectHideFlags: 0
@@ -863,7 +863,7 @@ RectTransform:
   m_Father: {fileID: 1699521867}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 1}
+  m_AnchorMax: {x: 0.15, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 10, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -1541,7 +1541,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Player
   ballPrefab: {fileID: 5618794799030138206, guid: 1300af48c8a11eb42af4dedb54671722, type: 3}
   powerslider: {fileID: 568677378}
-  gameManagerScript: {fileID: 0}
+  gameManagerScript: {fileID: 1208628455}
 --- !u!1001 &759581250
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2038,8 +2038,8 @@ MonoBehaviour:
   contador: {fileID: 598753584}
   startButton: {fileID: 94156064}
   tittle: {fileID: 837816520}
-  slider: {fileID: 568677378}
   icon: {fileID: 1511720234}
+  powerSlider: {fileID: 568677378}
 --- !u!4 &1236797921 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 741d2a297cc35cd4289295edbbd12214, type: 3}
@@ -2516,6 +2516,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Counter
   CounterText: {fileID: 598753586}
+  Count: 0
 --- !u!54 &1451368122
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -3217,8 +3218,8 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 746600534}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 1}
+  m_AnchorMin: {x: 0.15, y: 0}
+  m_AnchorMax: {x: 0.15, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
